@@ -560,4 +560,11 @@ const games = [
     description: "A simple 10x10 block game",
     url: "https://aquasnail-labs.github.io/tettest/"
 },
+{
+    id: "gtipreview",
+    name: "GTI (Early Access Preview)",
+    icon: "https://i.ibb.co/xKTbBF6f/g.png",
+    description: "A game about stealing iron",
+    url: "https://spamsmilosakrfgd55.github.io/files/gt"
+},
 ];
